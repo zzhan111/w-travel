@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.npm/
+
+# Local env
+.env
+.env.local
+
+# Imported xlsx fixtures (often contain PII: real names, ticket numbers, addresses)
+# Keep them LOCAL. Only commit sanitized JSON fixtures.
+fixtures/raw/
+fixtures/*.xlsx
+
+# Allow only the explicitly committed JSON fixtures
+!fixtures/**/*.json
+
+# OpenClaw / Hermes state that might leak in
+.trajectory.jsonl
+.memos/
